@@ -1,0 +1,16 @@
+name: Idea
+description: An app to support, a feature, or a change you'd like.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: What you'd like Jacket to do.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it would let you do
+      description: The work you'd use it for. This helps us decide what comes first.

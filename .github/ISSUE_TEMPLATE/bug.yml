@@ -1,0 +1,39 @@
+name: Bug report
+description: Something in Jacket doesn't work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Jacket version
+      description: In Jacket's About pane.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS
+      placeholder: "MacBook Pro M3, macOS 26.1"
+    validations:
+      required: true
+  - type: input
+    id: gpu
+    attributes:
+      label: Card and eGPU enclosure
+      placeholder: "RTX 4070 in a Razer Core X"
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: Jacket › Settings › Show Logs › Copy, then paste here. Remove anything private first.
+      render: text
