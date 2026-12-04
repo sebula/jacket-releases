@@ -3,3 +3,6 @@ contact_links:
   - name: Docs
     url: https://www.sebula.com/jacket/docs/
     about: Setup, Python and PyTorch, CUDA, apps and Docker.
+  - name: Licences and payments
+    url: mailto:info@sebula.com
+    about: Questions about your licence or a payment. Please email us; don't post them here.
