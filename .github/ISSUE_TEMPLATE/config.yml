@@ -1,7 +1,7 @@
 blank_issues_enabled: false
 contact_links:
   - name: Docs
-    url: https://www.sebula.com/jacket/docs/
+    url: https://getjacket.app/docs/
     about: Setup, Python and PyTorch, CUDA, apps and Docker.
   - name: Licences and payments
     url: mailto:info@sebula.com

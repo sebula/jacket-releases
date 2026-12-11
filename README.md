@@ -2,10 +2,10 @@
 
 Real CUDA on your Mac: plug in an NVIDIA eGPU and build, train and run CUDA work with your own tools.
 
-- Website and docs: https://www.sebula.com/jacket/
+- Website and docs: https://getjacket.app/
 - Download: the latest release, on this repository's [Releases](https://github.com/sebula/jacket-releases/releases) page.
   Jacket updates itself after that.
-- Roadmap: https://www.sebula.com/jacket/docs/roadmap.html
+- Roadmap: https://getjacket.app/docs/roadmap.html
 
 ## Bugs and ideas
 
